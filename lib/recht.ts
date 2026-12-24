@@ -58,7 +58,7 @@ export const datenschutz: Abschnitt[] = [
   {
     titel: "Beratung und Gesundheitsdaten",
     absaetze: [
-      "Für die Beratung bearbeite ich Angaben zu Ihrer Person, Gesundheit und Ernährung sowie Abrechnungsdaten. Gesundheitsdaten sind besonders schützenswert. Ich verwende sie nur für Ihre Beratung, die Dokumentation und die Abrechnung.",
+      "Für die Beratung bearbeite ich Angaben zu Ihrer Person, Gesundheit und Ernährung sowie Abrechnungsdaten. Gesundheitsdaten sind besonders schützenswert. Ich verwende sie nur für Ihre Beratung, die Dokumentation und die Abrechnung. Wenn Sie mit Twint bezahlen, bearbeitet auch Twint die Zahlungsdaten. Dafür gelten die Datenschutzbestimmungen von Twint.",
       "Ich behandle Ihre Angaben vertraulich. Informationen an Ihre Ärztin, Ihren Arzt oder andere Fachpersonen gebe ich nur mit Ihrer Einwilligung weiter oder wenn das Gesetz es verlangt oder erlaubt.",
     ],
   },

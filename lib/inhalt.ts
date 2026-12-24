@@ -80,7 +80,7 @@ export const start = {
   ablaufTitel: "So einfach fangen wir an",
   ablauf: [
     { name: "Kennenlernen", text: "Sie erzählen, was Sie beschäftigt. Wir merken beide, ob es passt. Kostenlos, 15 Minuten." },
-    { name: "Erstgespräch", text: "Wir sprechen über Ihr Anliegen, Ihren Alltag und Ihre Essgewohnheiten. Dauer: [Minuten]." },
+    { name: "Erstgespräch", text: "Wir sprechen über Ihr Anliegen, Ihren Alltag und Ihre Essgewohnheiten. Dauer: 60 Minuten." },
     { name: "Ihr Plan", text: "Sie erhalten konkrete Schritte, die zu Ihrem Tagesablauf und Ihrem Geschmack passen." },
     { name: "Folgetermine", text: "Wir schauen, was funktioniert hat, und passen den Plan an. Üblicher Abstand: [Wochen]." },
   ],
@@ -99,11 +99,11 @@ export const start = {
 
 export const angebot = {
   titel: "Angebot und Preise",
-  text: "Wir lernen uns kostenlos kennen. Danach buchen Sie einzelne Termine oder das Paket. [Hinweis zur Zahlungsart.]",
+  text: "Wir lernen uns kostenlos kennen. Danach buchen Sie einzelne Termine oder das Paket. Sie bezahlen bequem mit Twint.",
   leistungen: [
     { name: "Kennenlernen", dauer: "15 Minuten", preis: "Kostenlos", text: "Wir sprechen kurz über Ihr Anliegen und schauen, ob es passt." },
-    { name: "Erstgespräch", dauer: "[Minuten]", preis: "CHF [Betrag]", text: "Anliegen, Gewohnheiten und Ziele besprechen, erste Schritte festlegen." },
-    { name: "Folgetermin", dauer: "[Minuten]", preis: "CHF [Betrag]", text: "Rückblick, offene Fragen und Anpassung Ihres Plans." },
+    { name: "Erstgespräch", dauer: "60 Minuten", preis: "CHF [Betrag]", text: "Anliegen, Gewohnheiten und Ziele besprechen, erste Schritte festlegen." },
+    { name: "Folgetermin", dauer: "30 Minuten", preis: "CHF [Betrag]", text: "Rückblick, offene Fragen und Anpassung Ihres Plans." },
     { name: "Paket", dauer: "3 Termine", preis: "CHF [Betrag]", text: "Erstgespräch und zwei Folgetermine. So hat Ihre neue Routine Zeit, sich einzuspielen." },
   ],
   kasseTitel: "Krankenkasse",
