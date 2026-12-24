@@ -52,7 +52,7 @@ export const start = {
     { name: "Psyche", text: "Wie Stress, Gefühle und Gewohnheiten mitessen, und was Ihnen guttut." },
   ],
   siebenTitel: "Sieben Kerne meiner Arbeit",
-  siebenText: "Das Wertvolle am Granatapfel steckt im Inneren. Diese sieben Grundsätze stecken in jeder Beratung.",
+  siebenText: "Sieben Grundsätze stecken in jeder Beratung. Tippen Sie auf einen Kern.",
   sieben: [
     { name: "Zuhören", text: "Ihre Geschichte kommt vor jeder Empfehlung." },
     { name: "Hinschauen", text: "Wir finden heraus, was hinter einer Gewohnheit steckt." },

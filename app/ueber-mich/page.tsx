@@ -9,7 +9,7 @@ export default function UeberMich() {
   return (
     <>
       <div className="breite seite person">
-        <img className="bild" src="/bilder/stuhl.svg" width={960} height={1200} alt="" />
+        <img className="bild" src="/bilder/portraet.svg" width={960} height={1200} alt="" />
         <div>
           <h1>{u.titel}</h1>
           {u.absaetze.map((a, i) => <p key={i} className={i ? "" : "gross"}><Text>{a}</Text></p>)}

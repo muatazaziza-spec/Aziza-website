@@ -1,11 +1,7 @@
 // Grafiken zum Konzept 3 und 7. Formen und Positionen stammen aus brand/LOGO.md.
-const oeffnung = "M0 -58C52 -22 52 40 0 76C-52 40 -52 -22 0 -58Z";
+export const oeffnung = "M0 -58C52 -22 52 40 0 76C-52 40 -52 -22 0 -58Z";
 export const kern = "M0 -13C8 -4 9 1 9 4A9 9 0 0 1 -9 4C-9 1 -8 -4 0 -13Z";
-const lage = [[0, -26, 0], [-17, -1, -20], [17, -1, 20], [0, 14, 0], [-16, 31, -15], [16, 31, 15], [0, 49, 0]];
-
-export function Zacke() {
-  return <svg className="zacke" viewBox="0 0 26 24" aria-hidden="true"><path d="M0 24L13 0L26 24Z" /></svg>;
-}
+export const lage = [[0, -26, 0], [-17, -1, -20], [17, -1, 20], [0, 14, 0], [-16, 31, -15], [16, 31, 15], [0, 49, 0]];
 
 /** Bewegter Granatapfel für die Startseite. In Ruhe sieht er aus wie /logo/aziza-symbol-3d.svg. */
 export function GranatapfelBewegt() {
@@ -24,14 +20,11 @@ export function GranatapfelBewegt() {
         <path fill="url(#a-koerper)" d="M-24 -84Q0 -90 24 -84C68 -74 94 -38 94 4C94 58 52 96 0 96C-52 96 -94 58 -94 4C-94 -38 -68 -74 -24 -84Z" />
         <ellipse cx="-52" cy="-30" rx="24" ry="40" transform="rotate(32 -52 -30)" fill="url(#a-glanz)" />
         <path className="a-oeffnung" fill="url(#a-oeffnung)" stroke="url(#a-rand)" strokeWidth="2.4" d={oeffnung} />
-        {/* Der unterste Kern fällt beim Scrollen zuerst. */}
         {lage.map(([x, y, w], i) => (
-          <g key={i} className="a-fall" style={{ "--i": 6 - i } as React.CSSProperties}>
-            <g transform={`translate(${x} ${y})`}>
-              <g className="a-kern">
-                <path fill="url(#a-kern)" transform={`rotate(${w})`} d={kern} />
-                <ellipse cx="-3" cy="1" rx="1.7" ry="2.8" fill="#fff" opacity=".5" />
-              </g>
+          <g key={i} transform={`translate(${x} ${y})`}>
+            <g className="a-kern" style={{ "--i": i } as React.CSSProperties}>
+              <path fill="url(#a-kern)" transform={`rotate(${w})`} d={kern} />
+              <ellipse cx="-3" cy="1" rx="1.7" ry="2.8" fill="#fff" opacity=".5" />
             </g>
           </g>
         ))}

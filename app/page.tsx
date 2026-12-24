@@ -2,7 +2,8 @@ import Link from "next/link";
 import { Auswahl } from "@/components/Auswahl";
 import { Buchen } from "@/components/Buchen";
 import { Offen } from "@/components/Offen";
-import { GranatapfelBewegt, Zacke } from "@/components/Granatapfel";
+import { GranatapfelBewegt } from "@/components/Granatapfel";
+import { Krone } from "@/components/Krone";
 import { Programme } from "@/components/Programme";
 import { SiebenKerne } from "@/components/SiebenKerne";
 import { Text } from "@/components/Text";
@@ -19,7 +20,7 @@ export default function Start() {
             <div className="reihe"><Buchen /><Link className="still" href="/angebot">Angebot und Preise</Link></div>
             <p><Text>{start.knopfText}</Text></p>
           </div>
-          <GranatapfelBewegt />
+          <a className="held-link" href="#kerne"><GranatapfelBewegt /><span>Was steckt in den sieben Kernen?</span></a>
         </div>
       </section>
 
@@ -68,16 +69,9 @@ export default function Start() {
 
       <section className="zart">
         <div className="breite abschnitt">
-        <div className="mit-bild">
-          <div>
-            <h2>{start.dreiTitel}</h2>
-            <p className="gross einleitung">{start.dreiText}</p>
-          </div>
-          <img className="bild zeigen" src="/bilder/granatapfel.svg" width={1200} height={800} alt="" />
-        </div>
-        <ul className="drei">
-          {start.drei.map((s) => <li key={s.name}><Zacke /><h3>{s.name}</h3><p>{s.text}</p></li>)}
-        </ul>
+        <h2>{start.dreiTitel}</h2>
+        <p className="gross einleitung">{start.dreiText}</p>
+        <Krone />
         </div>
       </section>
 
