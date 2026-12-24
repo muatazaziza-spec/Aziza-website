@@ -3,6 +3,7 @@
 Erster Entwurf mit Next.js, gedacht für Vercel.
 
 - **Texte ändern:** `lib/inhalt.ts`. Alles in `[Klammern]` ist ein Platzhalter und wird auf der Seite markiert.
+- **Marke:** `brand/brandguide.pdf` und `brand/LOGO.md`. Die Logos in `public/logo` und `app/icon.svg` sind aus `LOGO.md` abgeleitet.
 - **Offene Fragen:** `ENTSCHEIDE.md`
 - **Lokal ansehen:** `npm install`, dann `npm run dev`
 

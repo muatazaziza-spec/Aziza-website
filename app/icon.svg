@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 300" width="260" height="300" role="img" aria-label="Aziza Ernährungsberatung">
+  <g id="aziza-symbol" transform="translate(130 168)">
+  <path fill="#8E1F3B" fill-rule="evenodd" d="M-24 -84L-36 -124L-13 -108L0 -132L13 -108L36 -124L24 -84C68 -74 94 -38 94 4C94 58 52 96 0 96C-52 96 -94 58 -94 4C-94 -38 -68 -74 -24 -84ZM0 -58C52 -22 52 40 0 76C-52 40 -52 -22 0 -58Z"/>
+  <path fill="#F8D9D3" d="M0 -58C52 -22 52 40 0 76C-52 40 -52 -22 0 -58Z"/>
+  <path fill="#8E1F3B" transform="translate(0 -26) rotate(0) scale(1)" d="M0 -13C8 -4 9 1 9 4A9 9 0 0 1 -9 4C-9 1 -8 -4 0 -13Z"/>
+  <path fill="#8E1F3B" transform="translate(-17 -1) rotate(-20) scale(1)" d="M0 -13C8 -4 9 1 9 4A9 9 0 0 1 -9 4C-9 1 -8 -4 0 -13Z"/>
+  <path fill="#8E1F3B" transform="translate(17 -1) rotate(20) scale(1)" d="M0 -13C8 -4 9 1 9 4A9 9 0 0 1 -9 4C-9 1 -8 -4 0 -13Z"/>
+  <path fill="#8E1F3B" transform="translate(0 14) rotate(0) scale(1)" d="M0 -13C8 -4 9 1 9 4A9 9 0 0 1 -9 4C-9 1 -8 -4 0 -13Z"/>
+  <path fill="#8E1F3B" transform="translate(-16 31) rotate(-15) scale(1)" d="M0 -13C8 -4 9 1 9 4A9 9 0 0 1 -9 4C-9 1 -8 -4 0 -13Z"/>
+  <path fill="#8E1F3B" transform="translate(16 31) rotate(15) scale(1)" d="M0 -13C8 -4 9 1 9 4A9 9 0 0 1 -9 4C-9 1 -8 -4 0 -13Z"/>
+  <path fill="#8E1F3B" transform="translate(0 49) rotate(0) scale(1)" d="M0 -13C8 -4 9 1 9 4A9 9 0 0 1 -9 4C-9 1 -8 -4 0 -13Z"/>
+</g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 300" width="260" height="300" role="img" aria-label="Aziza Ernährungsberatung">
+  <defs>
+    <radialGradient id="aziza-koerper" gradientUnits="userSpaceOnUse" cx="-34" cy="-34" r="150"><stop offset="0" stop-color="#B53A56"/><stop offset=".45" stop-color="#8E1F3B"/><stop offset="1" stop-color="#5E1026"/></radialGradient>
+    <linearGradient id="aziza-krone" gradientUnits="userSpaceOnUse" x1="-30" y1="-128" x2="26" y2="-74"><stop offset="0" stop-color="#AC3550"/><stop offset=".55" stop-color="#8A1D38"/><stop offset="1" stop-color="#5E1026"/></linearGradient>
+    <radialGradient id="aziza-glanz"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="aziza-oeffnung" gradientUnits="userSpaceOnUse" x1="-34" y1="-30" x2="34" y2="46"><stop offset="0" stop-color="#E3AFA9"/><stop offset=".4" stop-color="#F6D3CC"/><stop offset="1" stop-color="#FDEBE6"/></linearGradient>
+    <linearGradient id="aziza-rand" gradientUnits="userSpaceOnUse" x1="-40" y1="-30" x2="40" y2="50"><stop offset="0" stop-color="#6A142C"/><stop offset="1" stop-color="#C9607A"/></linearGradient>
+    <radialGradient id="aziza-kern" cx=".36" cy=".5" r=".7"><stop offset="0" stop-color="#C74A65"/><stop offset=".55" stop-color="#92203D"/><stop offset="1" stop-color="#6A142C"/></radialGradient>
+  </defs>
+  <g id="aziza-symbol" transform="translate(130 168)">
+    <!-- Krone -->
+    <path fill="url(#aziza-krone)" d="M-26 -76L-36 -124L-13 -108L0 -132L13 -108L36 -124L26 -76Z"/>
+    <!-- Körper -->
+    <path fill="url(#aziza-koerper)" d="M-24 -84Q0 -90 24 -84C68 -74 94 -38 94 4C94 58 52 96 0 96C-52 96 -94 58 -94 4C-94 -38 -68 -74 -24 -84Z"/>
+    <!-- Glanzlicht -->
+    <ellipse cx="-52" cy="-30" rx="24" ry="40" transform="rotate(32 -52 -30)" fill="url(#aziza-glanz)"/>
+    <!-- Öffnung -->
+    <path fill="url(#aziza-oeffnung)" stroke="url(#aziza-rand)" stroke-width="2.4" d="M0 -58C52 -22 52 40 0 76C-52 40 -52 -22 0 -58Z"/>
+    <!-- Kerne -->
+    <path fill="url(#aziza-kern)" transform="translate(0 -26) rotate(0)" d="M0 -13C8 -4 9 1 9 4A9 9 0 0 1 -9 4C-9 1 -8 -4 0 -13Z"/>
+    <ellipse cx="-3" cy="-25" rx="1.7" ry="2.8" fill="#fff" opacity=".5"/>
+    <path fill="url(#aziza-kern)" transform="translate(-17 -1) rotate(-20)" d="M0 -13C8 -4 9 1 9 4A9 9 0 0 1 -9 4C-9 1 -8 -4 0 -13Z"/>
+    <ellipse cx="-20" cy="0" rx="1.7" ry="2.8" fill="#fff" opacity=".5"/>
+    <path fill="url(#aziza-kern)" transform="translate(17 -1) rotate(20)" d="M0 -13C8 -4 9 1 9 4A9 9 0 0 1 -9 4C-9 1 -8 -4 0 -13Z"/>
+    <ellipse cx="14" cy="0" rx="1.7" ry="2.8" fill="#fff" opacity=".5"/>
+    <path fill="url(#aziza-kern)" transform="translate(0 14) rotate(0)" d="M0 -13C8 -4 9 1 9 4A9 9 0 0 1 -9 4C-9 1 -8 -4 0 -13Z"/>
+    <ellipse cx="-3" cy="15" rx="1.7" ry="2.8" fill="#fff" opacity=".5"/>
+    <path fill="url(#aziza-kern)" transform="translate(-16 31) rotate(-15)" d="M0 -13C8 -4 9 1 9 4A9 9 0 0 1 -9 4C-9 1 -8 -4 0 -13Z"/>
+    <ellipse cx="-19" cy="32" rx="1.7" ry="2.8" fill="#fff" opacity=".5"/>
+    <path fill="url(#aziza-kern)" transform="translate(16 31) rotate(15)" d="M0 -13C8 -4 9 1 9 4A9 9 0 0 1 -9 4C-9 1 -8 -4 0 -13Z"/>
+    <ellipse cx="13" cy="32" rx="1.7" ry="2.8" fill="#fff" opacity=".5"/>
+    <path fill="url(#aziza-kern)" transform="translate(0 49) rotate(0)" d="M0 -13C8 -4 9 1 9 4A9 9 0 0 1 -9 4C-9 1 -8 -4 0 -13Z"/>
+    <ellipse cx="-3" cy="50" rx="1.7" ry="2.8" fill="#fff" opacity=".5"/>
+  </g>
+</svg>

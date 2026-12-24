@@ -20,11 +20,6 @@ export const praxis = {
 export const start = {
   titel: "Essen, das zu Ihrem Alltag passt",
   text: "Persönliche Ernährungsberatung bei [Schwerpunkt 1], [Schwerpunkt 2] und [Schwerpunkt 3]. Vor Ort in [Ort] oder online.",
-  teller: [
-    { anteil: "½", name: "Gemüse und Obst" },
-    { anteil: "¼", name: "Vollkorn" },
-    { anteil: "¼", name: "Protein" },
-  ],
   schwerpunkteTitel: "Womit Sie zu mir kommen können",
   schwerpunkte: [
     { name: "[Schwerpunkt 1]", text: "[Zwei Sätze: Welche Situation kennt die Person, und wobei helfen Sie?]" },

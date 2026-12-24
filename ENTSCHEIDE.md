@@ -44,7 +44,7 @@ Empfehlung: dein Name plus «Ernährungsberatung», falls du allein arbeitest.
 ## C. Gestaltung und Inhalte
 
 **11. Hast du schon Logo, Farben oder Schriften?**
-**Antwort:**
+**Antwort:** Ja, siehe `brand/brandguide.pdf` und `brand/LOGO.md`.
 
 **12. Welche drei Wörter beschreiben die gewünschte Wirkung?** Zum Beispiel warm, fachlich, modern. Gern auch zwei, drei Websites, die dir gefallen.
 **Antwort:**

@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { Buchen } from "@/components/Buchen";
-import { Teller } from "@/components/Teller";
 import { Text } from "@/components/Text";
 import { start, ueberMich } from "@/lib/inhalt";
 
@@ -14,12 +13,7 @@ export default function Start() {
             <p className="gross"><Text>{start.text}</Text></p>
             <div className="reihe"><Buchen /><Link className="still" href="/angebot">Angebot und Preise</Link></div>
           </div>
-          <figure>
-            <Teller />
-            <figcaption>
-              {start.teller.map((t) => <span key={t.name}><b>{t.anteil}</b> {t.name}</span>)}
-            </figcaption>
-          </figure>
+          <img className="held-bild" src="/logo/aziza-symbol-3d.svg" width={260} height={300} alt="" />
         </div>
       </section>
 
@@ -32,7 +26,7 @@ export default function Start() {
         </ul>
       </section>
 
-      <section className="gruen">
+      <section className="band">
         <div className="breite abschnitt">
           <h2>{start.ablaufTitel}</h2>
           <ol className="ablauf">

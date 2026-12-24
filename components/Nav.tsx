@@ -3,7 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const links = [
-  ["/angebot", "Angebot und Preise"],
+  ["/angebot", "Angebot"],
   ["/ueber-mich", "Über mich"],
   ["/kontakt", "Kontakt"],
 ] as const;
