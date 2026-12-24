@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Cinzel, Figtree } from "next/font/google";
 import Link from "next/link";
+import { ViewTransition } from "react";
 import { Nav } from "@/components/Nav";
 import { Buchen } from "@/components/Buchen";
 import { Text } from "@/components/Text";
@@ -33,7 +34,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             <Nav />
           </div>
         </header>
-        <main id="inhalt">{children}</main>
+        <main id="inhalt"><ViewTransition>{children}</ViewTransition></main>
         <footer className="fuss">
           <div className="breite">
             <div className="fuss-ruf">
