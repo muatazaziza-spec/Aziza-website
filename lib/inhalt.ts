@@ -8,7 +8,7 @@ export const praxis = {
   person: "Aziza Al-Shavakh",
   titel: "In Ausbildung: [Ausbildung und Schule]",
   strasse: "[Strasse und Nummer]",
-  ort: "[PLZ und Ort]",
+  ort: "[PLZ] Zürich",
   land: "Schweiz",
   email: "[E-Mail-Adresse]",
   telefon: "[Telefonnummer]",
@@ -19,7 +19,7 @@ export const praxis = {
 
 export const start = {
   titel: "Gesund von innen",
-  text: "Es geht um mehr als Ab- oder Zunehmen: um Ihre Routine und Ihre Beziehung zum Essen. Ich begleite Sie Schritt für Schritt, vor Ort in [Ort] oder online.",
+  text: "Es geht um mehr als Ab- oder Zunehmen: um Ihre Routine und Ihre Beziehung zum Essen. Ich begleite Sie Schritt für Schritt, vor Ort in Zürich oder online.",
   // Konzept 3 und 7, siehe brand/KONZEPT-3-7.md
   dreiTitel: "Drei Zacken, eine Krone",
   dreiText: "Ernährung ist nur ein Teil des Ganzen. In der Beratung schauen wir auf drei Bereiche, die sich gegenseitig beeinflussen.",

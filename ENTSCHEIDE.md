@@ -6,7 +6,7 @@ So geht's: Schreib deine Antwort hinter **Antwort:**. Stichworte genügen. Wo du
 
 **1. In welchem Land arbeitest du?** Schweiz, Deutschland oder Österreich?
 Bestimmt Rechtstexte, Berufsbezeichnung und Krankenkassen-Infos.
-**Antwort:** Schweiz. Noch offen: Kanton und Ort.
+**Antwort:** Schweiz, Zürich.
 
 **2. Was soll ein Besucher auf der Website vor allem tun?** Termin buchen, anrufen, Formular senden oder etwas kaufen?
 Empfehlung: ein kostenloses Erstgespräch buchen, als einziger Hauptknopf auf jeder Seite.
