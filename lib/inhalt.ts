@@ -102,9 +102,9 @@ export const angebot = {
   text: "Wir lernen uns kostenlos kennen. Danach buchen Sie einzelne Termine oder das Paket. Sie bezahlen bequem mit Twint.",
   leistungen: [
     { name: "Kennenlernen", dauer: "15 Minuten", preis: "Kostenlos", text: "Wir sprechen kurz über Ihr Anliegen und schauen, ob es passt." },
-    { name: "Erstgespräch", dauer: "60 Minuten", preis: "CHF [Betrag]", text: "Anliegen, Gewohnheiten und Ziele besprechen, erste Schritte festlegen." },
-    { name: "Folgetermin", dauer: "30 Minuten", preis: "CHF [Betrag]", text: "Rückblick, offene Fragen und Anpassung Ihres Plans." },
-    { name: "Paket", dauer: "3 Termine", preis: "CHF [Betrag]", text: "Erstgespräch und zwei Folgetermine. So hat Ihre neue Routine Zeit, sich einzuspielen." },
+    { name: "Erstgespräch", dauer: "60 Minuten", preis: "CHF 90", text: "Anliegen, Gewohnheiten und Ziele besprechen, erste Schritte festlegen." },
+    { name: "Folgetermin", dauer: "30 Minuten", preis: "CHF 50", text: "Rückblick, offene Fragen und Anpassung Ihres Plans." },
+    { name: "Paket", dauer: "3 Termine", preis: "CHF 170", text: "Erstgespräch und zwei Folgetermine. So hat Ihre neue Routine Zeit, sich einzuspielen. Sie sparen CHF 20 gegenüber einzelnen Terminen." },
   ],
   kasseTitel: "Krankenkasse",
   kasse: "Ich bin noch in Ausbildung und rechne zurzeit nicht über die Krankenkasse ab. Sie bezahlen die Beratung selbst.",
