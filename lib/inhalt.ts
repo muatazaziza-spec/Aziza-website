@@ -51,8 +51,8 @@ export const start = {
   programmeTitel: "Leitfäden zum Einstieg",
   programmeText: "Bevor ich Ihren persönlichen Plan erstelle, lernen Sie die Grundlagen kennen. Dafür erhalten Sie beim ersten Gespräch einen Leitfaden.",
   programme: [
-    { name: "Für Frauen: Essen nach Zyklusphasen", text: "Eine Lebensmittelliste für jede Phase des Menstruationszyklus, mit einfachen Ideen für den Alltag.", preis: "Kostenlos beim ersten Gespräch" },
-    { name: "Für Männer: Der ausgewogene Teller", text: "So stellen Sie Ihren Teller zusammen, mit einer Liste empfehlenswerter Lebensmittel.", preis: "Kostenlos beim ersten Gespräch" },
+    { name: "Für Frauen: Essen nach Zyklusphasen", text: "Empfehlenswerte Lebensmittel für jede Phase des Menstruationszyklus, und warum sie guttun.", preis: "Kostenlos beim ersten Gespräch" },
+    { name: "Für Männer: Der ausgewogene Teller", text: "So stellen Sie Ihren Teller zusammen. Mit empfehlenswerten Lebensmitteln, und warum sie guttun.", preis: "Kostenlos beim ersten Gespräch" },
   ],
   ablaufTitel: "So läuft die Beratung ab",
   ablauf: [
