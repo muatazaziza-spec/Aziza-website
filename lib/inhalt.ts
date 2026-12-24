@@ -18,7 +18,7 @@ export const praxis = {
 };
 
 export const start = {
-  titel: "Gesund von innen.\nOhne Verbote.",
+  titel: "Gesund\nvon innen.\nOhne Verbote.",
   text: "Sie wissen viel über gesundes Essen, und im Alltag klappt es trotzdem nicht? Gemeinsam finden wir eine Routine, die zu Ihnen passt. In Zürich oder online.",
   knopfText: "[Kostenlos, 15 Minuten.] Danach entscheiden Sie in Ruhe.",
   kennenTitel: "Kennen Sie das?",
