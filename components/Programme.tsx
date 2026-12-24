@@ -5,6 +5,7 @@ export function Programme() {
   return (
     <section className="programme">
       <h2>{start.programmeTitel}</h2>
+      <p className="einleitung">{start.programmeText}</p>
       <ul>
         {start.programme.map((p) => (
           <li key={p.name}>

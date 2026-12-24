@@ -41,16 +41,18 @@ export const start = {
   ],
   fuerWenTitel: "Für wen ich Pläne erstelle",
   fuerWen: [
+    { name: "Gesund im Alltag", text: "Für alle, die sich gesund fühlen und ihre Routine oder ihre Beziehung zum Essen verbessern möchten." },
     { name: "Sport", text: "Essen rund um Training, Wettkampf und Erholung." },
     { name: "Schwangerschaft", text: "Ausgewogen essen in einer besonderen Zeit, in Absprache mit Ihrer Ärztin, Ihrem Arzt oder Ihrer Hebamme." },
     { name: "Diabetes", text: "Mahlzeiten und Routine im Alltag, ergänzend zu Ihrer ärztlichen Behandlung." },
     { name: "PCOS", text: "Ernährung im Alltag mit polyzystischem Ovarialsyndrom, ergänzend zu Ihrer ärztlichen Behandlung." },
   ],
   fuerWenHinweis: "Meine Begleitung ersetzt keine ärztliche Behandlung. Medikamente ändern Sie bitte nur nach Rücksprache mit Ihrer Ärztin oder Ihrem Arzt.",
-  programmeTitel: "Meine Programme",
+  programmeTitel: "Leitfäden zum Einstieg",
+  programmeText: "Bevor ich Ihren persönlichen Plan erstelle, lernen Sie die Grundlagen kennen. Dafür erhalten Sie beim ersten Gespräch einen Leitfaden.",
   programme: [
-    { name: "Ernährungsplan nach Phasen für Frauen", text: "Mein eigenes Programm für Frauen. [Welche Phasen, und was ist enthalten?]", preis: "Kostenlos beim ersten Gespräch" },
-    { name: "Ernährungsbuch für Männer", text: "Mein Buch über Ernährung für Männer. [Inhalt und Umfang.]", preis: "[Preis oder kostenlos]" },
+    { name: "Für Frauen: Essen nach Zyklusphasen", text: "Eine Lebensmittelliste für jede Phase des Menstruationszyklus, mit einfachen Ideen für den Alltag.", preis: "Kostenlos beim ersten Gespräch" },
+    { name: "Für Männer: Der ausgewogene Teller", text: "So stellen Sie Ihren Teller zusammen, mit einer Liste empfehlenswerter Lebensmittel.", preis: "Beim ersten Gespräch [kostenlos?]" },
   ],
   ablaufTitel: "So läuft die Beratung ab",
   ablauf: [
