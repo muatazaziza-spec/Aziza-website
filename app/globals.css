@@ -65,6 +65,8 @@ nav a:hover, nav a[aria-current] { text-decoration: underline; text-decoration-c
 .programme { margin-top: clamp(3.5rem, 7vw, 5.5rem); }
 .programme ul { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2rem; }
 .programme li { display: grid; gap: .75rem; align-content: start; background: var(--zartrose); padding: clamp(1.5rem, 3vw, 2.25rem); }
+.broschuere { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-bottom: .75rem; }
+.broschuere img { display: block; width: 100%; height: auto; }
 .programm-preis { font-weight: 600; color: var(--granatrot); }
 .band { background: var(--rose); }
 .ablauf { counter-reset: n; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; margin-top: 2.5rem; }

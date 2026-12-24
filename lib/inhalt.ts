@@ -48,13 +48,12 @@ export const start = {
     { name: "PCOS", text: "Ernährung im Alltag mit polyzystischem Ovarialsyndrom, ergänzend zu Ihrer ärztlichen Behandlung." },
   ],
   fuerWenHinweis: "Meine Begleitung ersetzt keine ärztliche Behandlung. Medikamente ändern Sie bitte nur nach Rücksprache mit Ihrer Ärztin oder Ihrem Arzt.",
-  programmeTitel: "Leitfäden zum Einstieg",
-  programmeText: "Bevor ich Ihren persönlichen Plan erstelle, lernen Sie die Grundlagen kennen. Dafür erhalten Sie beim ersten Gespräch einen Leitfaden.",
+  programmeTitel: "Zwei Broschüren zum Einstieg",
+  programmeText: "Bevor ich Ihren persönlichen Plan erstelle, lernen Sie den Kern ausgewogener Ernährung kennen. Dafür erhalten Sie beim ersten Gespräch eine Broschüre.",
   programme: [
-    { name: "Für Frauen: Essen nach Zyklusphasen", text: "Empfehlenswerte Lebensmittel für jede Phase des Menstruationszyklus, und warum sie guttun.", preis: "Kostenlos beim ersten Gespräch" },
-    { name: "Für Männer: Der ausgewogene Teller", text: "So stellen Sie Ihren Teller zusammen. Mit empfehlenswerten Lebensmitteln, und warum sie guttun.", preis: "Kostenlos beim ersten Gespräch" },
-  ],
-  ablaufTitel: "So läuft die Beratung ab",
+    { bild: "frauen", name: "Für Frauen: Vier Phasen, ein Rhythmus", text: "Was Ihr Zyklus mit Ihrem Appetit zu tun hat, und welche Lebensmittel Sie in jeder Phase begleiten.", phasen: "Menstruation, Follikelphase, Eisprung, Lutealphase", preis: "Kostenlos beim ersten Gespräch" },
+    { bild: "maenner", name: "Für Männer: Vier Phasen, ein Tag", text: "Was Ihr Teller mit Energie, Kraft und Schlaf zu tun hat, vom Morgen bis zum Abend.", phasen: "Morgen, Mittag, Nachmittag, Abend", preis: "Kostenlos beim ersten Gespräch" },
+  ],  ablaufTitel: "So läuft die Beratung ab",
   ablauf: [
     { name: "Erstgespräch", text: "Wir sprechen über Ihr Anliegen, Ihren Alltag und Ihre Essgewohnheiten. Dauer: [Minuten]." },
     { name: "Ihr Plan", text: "Sie erhalten konkrete Schritte, die zu Ihrem Tagesablauf und Ihrem Geschmack passen." },
