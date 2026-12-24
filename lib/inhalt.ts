@@ -41,7 +41,7 @@ export const start = {
   offen: [
     { name: "Aktuelles Wissen", text: "Ich lerne, was heute gilt, und stütze mich auf Studien und die Schweizer Ernährungsempfehlungen." },
     { name: "Klare Grenzen", text: "Ich stelle keine Diagnosen. Wenn Sie ärztliche Hilfe oder eine Ernährungstherapie brauchen, sage ich es Ihnen." },
-    { name: "Fairer Preis", text: "[Einführungspreis, solange ich in Ausbildung bin.]" },
+    { name: "Fairer Preis", text: "Solange ich in Ausbildung bin, gelten Einführungspreise." },
   ],
   // Konzept 3 und 7, siehe brand/KONZEPT-3-7.md
   dreiTitel: "Drei Zacken, eine Krone",
@@ -92,14 +92,14 @@ export const start = {
     { frage: "Übernimmt die Krankenkasse die Kosten?", antwort: "Nein, zurzeit nicht. Ich bin noch in Ausbildung und rechne nicht über die Krankenkasse ab. Sie bezahlen die Beratung selbst." },
     { frage: "Was bringe ich zum Erstgespräch mit?", antwort: "[Zum Beispiel ein Ernährungstagebuch über drei Tage.]" },
     { frage: "Beraten Sie auch bei Krankheiten?", antwort: "Ich stelle keine Diagnosen und behandle keine Krankheiten. Bei Diabetes oder PCOS begleite ich Sie ergänzend, in Absprache mit Ihrer Ärztin oder Ihrem Arzt. Bei Essstörungen oder ärztlich verordneter Ernährungstherapie wenden Sie sich bitte an eine zugelassene Fachperson." },
-    { frage: "Geht die Beratung auch online?", antwort: "[Ja oder nein, und mit welchem Programm.]" },
-    { frage: "Wie sage ich einen Termin ab?", antwort: "Per E-Mail oder Telefon, mindestens [24] Stunden vorher." },
+    { frage: "Geht die Beratung auch online?", antwort: "Ja, über Zoom. Sie erhalten vor dem Termin einen Link." },
+    { frage: "Wie sage ich einen Termin ab?", antwort: "Per E-Mail oder Telefon, mindestens 24 Stunden vorher." },
   ],
 };
 
 export const angebot = {
   titel: "Angebot und Preise",
-  text: "Wir lernen uns kostenlos kennen. Danach buchen Sie einzelne Termine oder das Paket. Sie bezahlen bequem mit Twint.",
+  text: "Wir lernen uns kostenlos kennen. Danach buchen Sie einzelne Termine oder das Paket. Es gelten Einführungspreise, solange ich in Ausbildung bin. Sie bezahlen bequem mit Twint.",
   leistungen: [
     { name: "Kennenlernen", dauer: "15 Minuten", preis: "Kostenlos", text: "Wir sprechen kurz über Ihr Anliegen und schauen, ob es passt." },
     { name: "Erstgespräch", dauer: "60 Minuten", preis: "CHF 90", text: "Anliegen, Gewohnheiten und Ziele besprechen, erste Schritte festlegen." },
@@ -109,7 +109,7 @@ export const angebot = {
   kasseTitel: "Krankenkasse",
   kasse: "Ich bin noch in Ausbildung und rechne zurzeit nicht über die Krankenkasse ab. Sie bezahlen die Beratung selbst.",
   absageTitel: "Absagen",
-  absage: "Bitte sagen Sie Termine mindestens [24] Stunden vorher ab. Später abgesagte oder versäumte Termine verrechne ich mit [Betrag oder Anteil].",
+  absage: "Bitte sagen Sie Termine mindestens 24 Stunden vorher ab, dann kostet es Sie nichts. Später abgesagte oder versäumte Termine verrechne ich mit [50 Prozent des Preises].",
 };
 
 export const ueberMich = {

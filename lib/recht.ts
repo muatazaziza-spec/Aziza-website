@@ -69,7 +69,7 @@ export const datenschutz: Abschnitt[] = [
       "Hosting der Website: Vercel Inc., USA",
       "E-Mail: [Anbieter und Land]",
       "Praxissoftware und Ablage: [Anbieter und Land]",
-      "Online-Beratung: [Programm, Anbieter und Land]",
+      "Online-Beratung: Zoom Communications, Inc., USA",
       "[Weitere Empfänger, zum Beispiel Treuhand]",
     ],
   },
@@ -77,7 +77,7 @@ export const datenschutz: Abschnitt[] = [
     titel: "Daten im Ausland",
     absaetze: [
       "Vercel bearbeitet technische Daten in den USA und liefert die Website über Server in weiteren Ländern weltweit aus. Vercel gibt an, nach dem Swiss-U.S. Data Privacy Framework zertifiziert zu sein. Für zertifizierte Unternehmen in den USA anerkennt der Bundesrat einen angemessenen Datenschutz.",
-      "[Länder und Schutzmassnahmen der übrigen Anbieter ergänzen.]",
+      "Bei einer Online-Beratung über Zoom können Daten in den USA und in weiteren Ländern bearbeitet werden. [Schutzmassnahmen von Zoom und der übrigen Anbieter ergänzen.]",
     ],
   },
   {
