@@ -19,7 +19,7 @@ export const praxis = {
 
 export const start = {
   titel: "Gesund\nvon innen.\nOhne Verbote.",
-  text: "Sie wissen viel über gesundes Essen, und im Alltag klappt es trotzdem nicht? Gemeinsam finden wir eine Routine, die zu Ihnen passt. In Zürich oder online.",
+  text: "Sie wissen viel über gesundes Essen, und im Alltag klappt es trotzdem nicht? Gemeinsam finden wir eine Routine, die zu Ihnen passt, auch wenn Sie ab- oder zunehmen möchten. In Zürich oder online.",
   knopfText: "Kostenlos, 15 Minuten. Danach entscheiden Sie in Ruhe.",
   kennenTitel: "Kennen Sie das?",
   kennen: [
@@ -65,6 +65,8 @@ export const start = {
   fuerWenTitel: "Für wen ich Pläne erstelle",
   fuerWen: [
     { name: "Gesund im Alltag", text: "Für alle, die sich gesund fühlen und ihre Routine oder ihre Beziehung zum Essen verbessern möchten." },
+    { name: "Abnehmen", text: "Schritt für Schritt, ohne Verbote und ohne Hungern. Wir beginnen bei Ihrer Routine, nicht bei der Waage." },
+    { name: "Zunehmen", text: "Mit nahrhaften Mahlzeiten, die Ihnen schmecken und in Ihren Tag passen. Bei ungewolltem Gewichtsverlust gehen Sie bitte zuerst zu Ihrer Ärztin oder Ihrem Arzt." },
     { name: "Sport", text: "Essen rund um Training, Wettkampf und Erholung." },
     { name: "Schwangerschaft", text: "Ausgewogen essen in einer besonderen Zeit, in Absprache mit Ihrer Ärztin, Ihrem Arzt oder Ihrer Hebamme." },
     { name: "Diabetes", text: "Mahlzeiten und Routine im Alltag, ergänzend zu Ihrer ärztlichen Behandlung." },
@@ -86,7 +88,8 @@ export const start = {
   ],
   fragenTitel: "Häufige Fragen",
   fragen: [
-    { frage: "Sie sind noch in Ausbildung. Bin ich bei Ihnen richtig?", antwort: "Ja, wenn Sie gesund sind und Ihre Routine oder Ihre Beziehung zum Essen verändern möchten. Im Kennenlerngespräch finden wir heraus, ob ich Ihnen helfen kann. Wenn nicht, sage ich es Ihnen offen." },
+    { frage: "Sie sind noch in Ausbildung. Bin ich bei Ihnen richtig?", antwort: "Ja, wenn Sie gesund sind und Ihre Routine, Ihr Gewicht oder Ihre Beziehung zum Essen verändern möchten. Im Kennenlerngespräch finden wir heraus, ob ich Ihnen helfen kann. Wenn nicht, sage ich es Ihnen offen." },
+    { frage: "Kann ich mit Ihnen ab- oder zunehmen?", antwort: "Ja, ich begleite Sie bei beidem. Wir schauen zuerst auf Ihre Gewohnheiten und Ihre Beziehung zum Essen, denn darauf baut eine Veränderung auf, die bleibt. Eine bestimmte Zahl auf der Waage verspreche ich nicht." },
     { frage: "Muss ich auf etwas verzichten?", antwort: "Nein. Ich arbeite ohne Verbotslisten. Wir schauen, was Sie öfter essen möchten und was gut in Ihren Alltag passt." },
     { frage: "Muss ich nach dem Kennenlernen weitermachen?", antwort: "Nein. Sie entscheiden danach in Ruhe, ob Sie einen Termin buchen." },
     { frage: "Übernimmt die Krankenkasse die Kosten?", antwort: "Nein, zurzeit nicht. Ich bin noch in Ausbildung und rechne nicht über die Krankenkasse ab. Sie bezahlen die Beratung selbst." },
@@ -115,7 +118,7 @@ export const angebot = {
 export const ueberMich = {
   titel: "Über mich",
   absaetze: [
-    "Ich bin Aziza Al-Shavakh. Ich möchte Menschen helfen, von innen gesund zu leben, nicht einfach ab- oder zuzunehmen.",
+    "Ich bin Aziza Al-Shavakh. Ich möchte Menschen helfen, von innen gesund zu leben. Ich begleite Sie auch beim Ab- oder Zunehmen, und die Basis bleibt dieselbe: Ihre Routine und Ihre Beziehung zum Essen.",
     "Unsere Beziehung zum Essen hat sich stark verändert. Wir leben im Überfluss und wissen manchmal nicht mehr, was wir essen dürfen und was nicht. Ich breche mit Klischees und teile Essen nicht in gut und schlecht ein.",
     "Mein Ziel ist eine Veränderung, die bleibt: in Ihrer Routine und in Ihrer Beziehung zum Essen. Zurzeit bin ich in Ausbildung: [Ausbildung und Schule].",
   ],
