@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: "Über mich" };
 export default function UeberMich() {
   return (
     <div className="breite seite person">
-      <div className="foto"><Text>[Porträtfoto von Ihnen]</Text></div>
+      <img className="bild" src="/bilder/stuhl.svg" width={960} height={1200} alt="" />
       <div>
         <h1>{u.titel}</h1>
         {u.absaetze.map((a, i) => <p key={i} className={i ? "" : "gross"}><Text>{a}</Text></p>)}

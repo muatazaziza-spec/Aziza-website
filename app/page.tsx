@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Buchen } from "@/components/Buchen";
-import { Kerne, Zacke } from "@/components/Granatapfel";
+import { Zacke } from "@/components/Granatapfel";
 import { Programme } from "@/components/Programme";
 import { Text } from "@/components/Text";
 import { start, ueberMich } from "@/lib/inhalt";
@@ -20,8 +20,13 @@ export default function Start() {
       </section>
 
       <section className="breite abschnitt">
-        <h2>{start.dreiTitel}</h2>
-        <p className="gross einleitung">{start.dreiText}</p>
+        <div className="mit-bild">
+          <div>
+            <h2>{start.dreiTitel}</h2>
+            <p className="gross einleitung">{start.dreiText}</p>
+          </div>
+          <img className="bild" src="/bilder/granatapfel.svg" width={1200} height={800} alt="" />
+        </div>
         <ul className="drei">
           {start.drei.map((s) => <li key={s.name}><Zacke /><h3>{s.name}</h3><p>{s.text}</p></li>)}
         </ul>
@@ -29,7 +34,7 @@ export default function Start() {
 
       <section className="zart">
         <div className="breite abschnitt sieben">
-          <Kerne />
+          <img className="bild" src="/bilder/sieben-kerne.svg" width={960} height={1200} alt="" />
           <div>
             <h2>{start.siebenTitel}</h2>
             <p className="gross einleitung">{start.siebenText}</p>
@@ -59,7 +64,7 @@ export default function Start() {
       </section>
 
       <section className="breite abschnitt person">
-        <div className="foto"><Text>[Porträtfoto von Ihnen]</Text></div>
+        <img className="bild" src="/bilder/portraet.svg" width={960} height={1200} alt="" />
         <div>
           <h2>{ueberMich.titel}</h2>
           {ueberMich.absaetze.slice(0, 2).map((a, i) => <p key={i} className={i ? "" : "gross"}><Text>{a}</Text></p>)}

@@ -7,8 +7,13 @@ export const metadata: Metadata = { title: "Kontakt" };
 export default function Kontakt() {
   return (
     <div className="breite seite">
-      <h1>{k.titel}</h1>
-      <p className="gross"><Text>{k.text}</Text></p>
+      <div className="mit-bild">
+        <div>
+          <h1>{k.titel}</h1>
+          <p className="gross einleitung"><Text>{k.text}</Text></p>
+        </div>
+        <img className="bild" src="/bilder/gespraech.svg" width={1200} height={800} alt="" />
+      </div>
       {p.buchungslink && <p><a className="knopf" href={p.buchungslink}>Termin online buchen</a></p>}
       <dl className="kontakt">
         <div><dt>E-Mail</dt><dd>{istPlatzhalter(p.email) ? <Text>{p.email}</Text> : <a href={`mailto:${p.email}`}>{p.email}</a>}</dd></div>

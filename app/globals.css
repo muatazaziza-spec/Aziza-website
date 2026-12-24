@@ -47,6 +47,10 @@ nav a:hover, nav a[aria-current] { text-decoration: underline; text-decoration-c
 
 .abschnitt { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 .einleitung { margin-top: 1rem; }
+/* Zeichnungen als Platzhalter bis zum Fotoshooting */
+.bild { display: block; width: 100%; height: auto; }
+.bild-breit { margin-top: 3rem; }
+.mit-bild { display: grid; grid-template-columns: 7fr 5fr; gap: clamp(2rem, 6vw, 5rem); align-items: center; }
 .zart { background: var(--zartrose); }
 .drei { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; margin-top: 3rem; }
 .drei h3 { font: 400 1.6rem/1.2 var(--titel); margin-block: 1rem .5rem; }
@@ -75,7 +79,6 @@ nav a:hover, nav a[aria-current] { text-decoration: underline; text-decoration-c
 .ablauf h3 { margin-bottom: .5rem; }
 .person { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(2rem, 6vw, 5rem); align-items: start; }
 .person > div:last-child { display: grid; gap: 1.25rem; }
-.foto { aspect-ratio: 4/5; background: var(--zartrose); display: grid; place-items: center; padding: 1.5rem; }
 .fragen { display: grid; grid-template-columns: 5fr 7fr; gap: 1.5rem clamp(2rem, 6vw, 5rem); padding-top: 0; }
 details { border-bottom: 1px solid var(--linie); }
 summary { cursor: pointer; font-weight: 600; font-size: 1.125rem; padding-block: 1.1rem; }
@@ -114,13 +117,12 @@ details p { padding-bottom: 1.25rem; }
 .fuss-unten img { width: 320px; max-width: 100%; height: auto; margin-left: -18px; }
 
 @media (max-width: 48rem) {
-  .held .breite, .zeilen li, .programme ul, .drei, .sieben, .ablauf, .person, .fragen, .zwei, .kontakt { grid-template-columns: 1fr; }
+  .held .breite, .zeilen li, .programme ul, .drei, .sieben, .mit-bild, .ablauf, .person, .fragen, .zwei, .kontakt { grid-template-columns: 1fr; }
   nav { gap: 0 1.25rem; font-size: 1rem; }
   .kopf .breite { padding-block: .6rem; }
   .marke { margin-left: 0; }
   .marke img { width: 52px; }
   .held-bild { width: 15rem; }
-  .foto { aspect-ratio: 4/3; }
   .kerne-bild { width: 15rem; }
   .sieben li { grid-template-columns: 2rem 1fr; }
   .sieben li p { grid-column: 2; }

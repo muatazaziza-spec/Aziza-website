@@ -10,6 +10,7 @@ export default function Angebot() {
     <div className="breite seite">
       <h1>{a.titel}</h1>
       <p className="gross"><Text>{a.text}</Text></p>
+      <img className="bild bild-breit" src="/bilder/tisch.svg" width={2400} height={800} alt="" />
       <ul className="preise">
         {a.leistungen.map((l) => (
           <li key={l.name}>
