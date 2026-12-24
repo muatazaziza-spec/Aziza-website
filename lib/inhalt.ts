@@ -20,7 +20,7 @@ export const praxis = {
 export const start = {
   titel: "Gesund\nvon innen.\nOhne Verbote.",
   text: "Sie wissen viel über gesundes Essen, und im Alltag klappt es trotzdem nicht? Gemeinsam finden wir eine Routine, die zu Ihnen passt. In Zürich oder online.",
-  knopfText: "[Kostenlos, 15 Minuten.] Danach entscheiden Sie in Ruhe.",
+  knopfText: "Kostenlos, 15 Minuten. Danach entscheiden Sie in Ruhe.",
   kennenTitel: "Kennen Sie das?",
   kennen: [
     "Jede Woche lesen Sie eine neue Regel, was Sie essen dürfen.",
@@ -79,7 +79,7 @@ export const start = {
   ],
   ablaufTitel: "So einfach fangen wir an",
   ablauf: [
-    { name: "Kennenlernen", text: "Sie erzählen, was Sie beschäftigt. Wir merken beide, ob es passt. [Kostenlos, 15 Minuten.]" },
+    { name: "Kennenlernen", text: "Sie erzählen, was Sie beschäftigt. Wir merken beide, ob es passt. Kostenlos, 15 Minuten." },
     { name: "Erstgespräch", text: "Wir sprechen über Ihr Anliegen, Ihren Alltag und Ihre Essgewohnheiten. Dauer: [Minuten]." },
     { name: "Ihr Plan", text: "Sie erhalten konkrete Schritte, die zu Ihrem Tagesablauf und Ihrem Geschmack passen." },
     { name: "Folgetermine", text: "Wir schauen, was funktioniert hat, und passen den Plan an. Üblicher Abstand: [Wochen]." },
@@ -99,12 +99,12 @@ export const start = {
 
 export const angebot = {
   titel: "Angebot und Preise",
-  text: "Sie buchen einzelne Termine oder ein Paket. [Hinweis zur Zahlungsart.]",
+  text: "Wir lernen uns kostenlos kennen. Danach buchen Sie einzelne Termine oder das Paket. [Hinweis zur Zahlungsart.]",
   leistungen: [
-    { name: "Kennenlernen", dauer: "[15 Minuten]", preis: "[Kostenlos]", text: "Wir sprechen kurz über Ihr Anliegen und schauen, ob es passt." },
+    { name: "Kennenlernen", dauer: "15 Minuten", preis: "Kostenlos", text: "Wir sprechen kurz über Ihr Anliegen und schauen, ob es passt." },
     { name: "Erstgespräch", dauer: "[Minuten]", preis: "CHF [Betrag]", text: "Anliegen, Gewohnheiten und Ziele besprechen, erste Schritte festlegen." },
     { name: "Folgetermin", dauer: "[Minuten]", preis: "CHF [Betrag]", text: "Rückblick, offene Fragen und Anpassung Ihres Plans." },
-    { name: "Paket", dauer: "[Anzahl Termine]", preis: "CHF [Betrag]", text: "Erstgespräch und mehrere Folgetermine. [Inhalt des Pakets.]" },
+    { name: "Paket", dauer: "3 Termine", preis: "CHF [Betrag]", text: "Erstgespräch und zwei Folgetermine. So hat Ihre neue Routine Zeit, sich einzuspielen." },
   ],
   kasseTitel: "Krankenkasse",
   kasse: "Ich bin noch in Ausbildung und rechne zurzeit nicht über die Krankenkasse ab. Sie bezahlen die Beratung selbst.",
