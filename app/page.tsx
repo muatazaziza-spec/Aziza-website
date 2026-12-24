@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Buchen } from "@/components/Buchen";
+import { Offen } from "@/components/Offen";
 import { Zacke } from "@/components/Granatapfel";
 import { Programme } from "@/components/Programme";
 import { Text } from "@/components/Text";
@@ -35,6 +36,8 @@ export default function Start() {
         </div>
       </section>
 
+      <Offen />
+
       <section className="band">
         <div className="breite abschnitt">
           <h2>{start.ablaufTitel}</h2>
@@ -51,14 +54,6 @@ export default function Start() {
           {ueberMich.absaetze.slice(0, 2).map((a, i) => <p key={i} className={i ? "" : "gross"}><Text>{a}</Text></p>)}
           <p><Link href="/ueber-mich">Mehr über mich und meine Ausbildung</Link></p>
         </div>
-      </section>
-
-      <section className="breite abschnitt offen">
-        <h2>{start.offenTitel}</h2>
-        <p className="gross einleitung">{start.offenText}</p>
-        <ul className="ablauf-liste">
-          {start.offen.map((s) => <li key={s.name}><h3>{s.name}</h3><p><Text>{s.text}</Text></p></li>)}
-        </ul>
       </section>
 
       <section className="breite abschnitt"><Programme /></section>

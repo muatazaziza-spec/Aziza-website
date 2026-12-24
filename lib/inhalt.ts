@@ -36,14 +36,14 @@ export const start = {
     { name: "Eine Routine für den Alltag", text: "Kleine Schritte, die auch in einer vollen Woche machbar sind." },
     { name: "Begleitung ohne Urteil", text: "Wir schauen gemeinsam, was klappt, und passen den Rest an." },
   ],
-  offenTitel: "Ich bin noch in Ausbildung",
-  offenText: "Das sage ich Ihnen lieber gleich. Für Sie bedeutet es:",
+  offenTitel: "Ich bin noch in Ausbildung. Das haben Sie davon.",
+  offenText: "Ich sage es Ihnen lieber gleich. Und auch, warum sich ein Gespräch mit mir lohnt:",
   offen: [
-    { name: "Aktuelles Wissen", text: "Ich lerne, was heute gilt, und stütze mich auf Studien und die Schweizer Ernährungsempfehlungen." },
-    { name: "Klare Grenzen", text: "Ich stelle keine Diagnosen. Wenn Sie ärztliche Hilfe oder eine Ernährungstherapie brauchen, sage ich es Ihnen." },
-    { name: "Fairer Preis", text: "Solange ich in Ausbildung bin, gelten Einführungspreise." },
-  ],
-  // Konzept 3 und 7, siehe brand/KONZEPT-3-7.md
+    { name: "Frisches Wissen", text: "Ich lerne, was heute gilt, und stütze mich auf Studien und die Schweizer Ernährungsempfehlungen. Alte Klischees lasse ich weg." },
+    { name: "Zeit für Sie", text: "Im Erstgespräch nehme ich mir 60 Minuten. Sie erzählen, ich höre zu, und erst dann entsteht Ihr Plan." },
+    { name: "Fairer Preis", text: "Solange ich in Ausbildung bin, gelten Einführungspreise. Das Kennenlernen ist kostenlos." },
+    { name: "Ehrlich mit Ihnen", text: "Ich kenne meine Grenzen. Wenn Sie ärztliche Hilfe oder eine Ernährungstherapie brauchen, sage ich es Ihnen." },
+  ],  // Konzept 3 und 7, siehe brand/KONZEPT-3-7.md
   dreiTitel: "Drei Zacken, eine Krone",
   dreiText: "Ernährung ist nur ein Teil des Ganzen. In der Beratung schauen wir auf drei Bereiche, die sich gegenseitig beeinflussen.",
   drei: [
