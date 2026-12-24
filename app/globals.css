@@ -59,6 +59,13 @@ nav a:hover, nav a[aria-current] { text-decoration: underline; text-decoration-c
 .sieben ol { counter-reset: k; margin-top: 2rem; }
 .sieben li { counter-increment: k; display: grid; grid-template-columns: 2rem 10rem 1fr; gap: .25rem 1rem; align-items: baseline; padding-block: .9rem; border-top: 1px solid var(--rose); }
 .sieben li::before { content: counter(k); font: 500 1.25rem/1 var(--titel); color: var(--granatrot); }
+.zeilen { margin-top: 2rem; border-top: 1px solid var(--linie); }
+.zeilen li { display: grid; grid-template-columns: 1fr 1.6fr; gap: .5rem 2rem; padding-block: 1.4rem; border-bottom: 1px solid var(--linie); }
+.nach { margin-top: 2rem; }
+.programme { margin-top: clamp(3.5rem, 7vw, 5.5rem); }
+.programme ul { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2rem; }
+.programme li { display: grid; gap: .75rem; align-content: start; background: var(--zartrose); padding: clamp(1.5rem, 3vw, 2.25rem); }
+.programm-preis { font-weight: 600; color: var(--granatrot); }
 .band { background: var(--rose); }
 .ablauf { counter-reset: n; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; margin-top: 2.5rem; }
 .ablauf li { counter-increment: n; }
@@ -105,7 +112,7 @@ details p { padding-bottom: 1.25rem; }
 .fuss-unten img { width: 320px; max-width: 100%; height: auto; margin-left: -18px; }
 
 @media (max-width: 48rem) {
-  .held .breite, .drei, .sieben, .ablauf, .person, .fragen, .zwei, .kontakt { grid-template-columns: 1fr; }
+  .held .breite, .zeilen li, .programme ul, .drei, .sieben, .ablauf, .person, .fragen, .zwei, .kontakt { grid-template-columns: 1fr; }
   nav { gap: 0 1.25rem; font-size: 1rem; }
   .kopf .breite { padding-block: .6rem; }
   .marke { margin-left: 0; }

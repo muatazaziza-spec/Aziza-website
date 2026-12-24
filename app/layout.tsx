@@ -12,7 +12,7 @@ const text = Figtree({ subsets: ["latin"], variable: "--f-text" });
 
 export const metadata: Metadata = {
   title: { default: `${praxis.name} ${praxis.zusatz}`, template: `%s | ${praxis.name} ${praxis.zusatz}` },
-  description: "Persönliche Ernährungsberatung, die zu Ihrem Alltag passt.",
+  description: "Gesund von innen: Begleitung für Ihre Routine und Ihre Beziehung zum Essen.",
   // Entwurf: Suchmaschinen aussperren. Vor dem Start diese Zeile entfernen.
   robots: { index: false, follow: false },
 };

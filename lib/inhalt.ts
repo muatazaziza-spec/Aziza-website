@@ -5,7 +5,7 @@
 export const praxis = {
   name: "Aziza",
   zusatz: "Ernährungsberatung",
-  person: "[Vor- und Nachname]",
+  person: "Aziza Al-Shavakh",
   titel: "In Ausbildung: [Ausbildung und Schule]",
   strasse: "[Strasse und Nummer]",
   ort: "[PLZ und Ort]",
@@ -18,8 +18,8 @@ export const praxis = {
 };
 
 export const start = {
-  titel: "Essen, das zu Ihrem Alltag passt",
-  text: "Ernährung, Bewegung und Psyche gehören zusammen. Ich begleite Sie Schritt für Schritt, vor Ort in [Ort] oder online.",
+  titel: "Gesund von innen",
+  text: "Es geht um mehr als Ab- oder Zunehmen: um Ihre Routine und Ihre Beziehung zum Essen. Ich begleite Sie Schritt für Schritt, vor Ort in [Ort] oder online.",
   // Konzept 3 und 7, siehe brand/KONZEPT-3-7.md
   dreiTitel: "Drei Zacken, eine Krone",
   dreiText: "Ernährung ist nur ein Teil des Ganzen. In der Beratung schauen wir auf drei Bereiche, die sich gegenseitig beeinflussen.",
@@ -33,11 +33,24 @@ export const start = {
   sieben: [
     { name: "Zuhören", text: "Ihre Geschichte kommt vor jeder Empfehlung." },
     { name: "Hinschauen", text: "Wir finden heraus, was hinter einer Gewohnheit steckt." },
-    { name: "Klarheit", text: "Ich erkläre einfach, damit Sie das Warum kennen." },
-    { name: "Genuss", text: "Essen darf Freude machen, auch wenn sich etwas ändert." },
-    { name: "Kleine Schritte", text: "Lieber eine machbare Veränderung als zehn Vorsätze." },
+    { name: "Klarheit", text: "Im Überfluss geht der Überblick leicht verloren. Ich räume mit Klischees auf." },
+    { name: "Genuss", text: "Ich teile Essen nicht in gut und schlecht ein." },
+    { name: "Kleine Schritte", text: "Wir ändern Ihre Routine so, dass es machbar bleibt." },
     { name: "Alltag", text: "Ihr Plan passt zu Familie, Arbeit und Budget." },
     { name: "Dranbleiben", text: "Rückschläge gehören dazu. Wir gehen gemeinsam weiter." },
+  ],
+  fuerWenTitel: "Für wen ich Pläne erstelle",
+  fuerWen: [
+    { name: "Sport", text: "Essen rund um Training, Wettkampf und Erholung." },
+    { name: "Schwangerschaft", text: "Ausgewogen essen in einer besonderen Zeit, in Absprache mit Ihrer Ärztin, Ihrem Arzt oder Ihrer Hebamme." },
+    { name: "Diabetes", text: "Mahlzeiten und Routine im Alltag, ergänzend zu Ihrer ärztlichen Behandlung." },
+    { name: "PCOS", text: "Ernährung im Alltag mit polyzystischem Ovarialsyndrom, ergänzend zu Ihrer ärztlichen Behandlung." },
+  ],
+  fuerWenHinweis: "Meine Begleitung ersetzt keine ärztliche Behandlung. Medikamente ändern Sie bitte nur nach Rücksprache mit Ihrer Ärztin oder Ihrem Arzt.",
+  programmeTitel: "Meine Programme",
+  programme: [
+    { name: "Ernährungsplan nach Phasen für Frauen", text: "Mein eigenes Programm für Frauen. [Welche Phasen, und was ist enthalten?]", preis: "Kostenlos beim ersten Gespräch" },
+    { name: "Ernährungsbuch für Männer", text: "Mein Buch über Ernährung für Männer. [Inhalt und Umfang.]", preis: "[Preis oder kostenlos]" },
   ],
   ablaufTitel: "So läuft die Beratung ab",
   ablauf: [
@@ -49,7 +62,7 @@ export const start = {
   fragen: [
     { frage: "Übernimmt die Krankenkasse die Kosten?", antwort: "Nein, zurzeit nicht. Ich bin noch in Ausbildung und rechne nicht über die Krankenkasse ab. Sie bezahlen die Beratung selbst." },
     { frage: "Was bringe ich zum Erstgespräch mit?", antwort: "[Zum Beispiel ein Ernährungstagebuch über drei Tage.]" },
-    { frage: "Beraten Sie auch bei Krankheiten?", antwort: "Nein. Ich stelle keine Diagnosen und behandle keine Krankheiten. Bei Beschwerden, Essstörungen oder ärztlich verordneter Ernährungstherapie wenden Sie sich bitte an Ihre Ärztin, Ihren Arzt oder eine zugelassene Fachperson." },
+    { frage: "Beraten Sie auch bei Krankheiten?", antwort: "Ich stelle keine Diagnosen und behandle keine Krankheiten. Bei Diabetes oder PCOS begleite ich Sie ergänzend, in Absprache mit Ihrer Ärztin oder Ihrem Arzt. Bei Essstörungen oder ärztlich verordneter Ernährungstherapie wenden Sie sich bitte an eine zugelassene Fachperson." },
     { frage: "Geht die Beratung auch online?", antwort: "[Ja oder nein, und mit welchem Programm.]" },
     { frage: "Wie sage ich einen Termin ab?", antwort: "Per E-Mail oder Telefon, mindestens [24] Stunden vorher." },
   ],
@@ -73,9 +86,9 @@ export const angebot = {
 export const ueberMich = {
   titel: "Über mich",
   absaetze: [
-    "Ich bin [Vor- und Nachname] aus [Ort] und mache zurzeit eine Ausbildung: [Ausbildung und Schule].",
-    "[Warum haben Sie diesen Beruf gewählt? Zwei bis drei Sätze in Ihren eigenen Worten.]",
-    "[Wie arbeiten Sie, und was ist Ihnen in der Beratung wichtig?]",
+    "Ich bin Aziza Al-Shavakh. Ich möchte Menschen helfen, von innen gesund zu leben, nicht einfach ab- oder zuzunehmen.",
+    "Unsere Beziehung zum Essen hat sich stark verändert. Wir leben im Überfluss und wissen manchmal nicht mehr, was wir essen dürfen und was nicht. Ich breche mit Klischees und teile Essen nicht in gut und schlecht ein.",
+    "Mein Ziel ist eine Veränderung, die bleibt: in Ihrer Routine und in Ihrer Beziehung zum Essen. Zurzeit bin ich in Ausbildung: [Ausbildung und Schule].",
   ],
   werdegangTitel: "Mein Weg",
   werdegang: [

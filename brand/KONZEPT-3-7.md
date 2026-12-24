@@ -4,6 +4,12 @@ Der Granatapfel im Logo hat drei Zacken in der Krone und sieben Kerne in der Öf
 
 **Leitsatz:** Drei Bereiche tragen Ihr Wohlbefinden. Sieben Grundsätze tragen unsere Zusammenarbeit.
 
+## Haltung
+
+- Gesund von innen statt nur Ab- oder Zunehmen
+- Veränderung in der Routine und in der Beziehung zum Essen
+- Essen ist nicht gut oder schlecht, Klischees werden aufgelöst
+
 ## Die drei Zacken: worum es geht
 
 | | Bereich | Bedeutung |
@@ -22,9 +28,9 @@ Vorschlag, noch nicht bestätigt.
 |---|---|---|
 | 1 | Zuhören | Die Geschichte der Person kommt vor jeder Empfehlung |
 | 2 | Hinschauen | Verstehen, was hinter einer Gewohnheit steckt |
-| 3 | Klarheit | Einfach erklären, damit das Warum verständlich ist |
-| 4 | Genuss | Essen darf Freude machen |
-| 5 | Kleine Schritte | Lieber eine machbare Veränderung als zehn Vorsätze |
+| 3 | Klarheit | Orientierung im Überfluss, ohne Klischees |
+| 4 | Genuss | Essen ist nicht gut oder schlecht |
+| 5 | Kleine Schritte | Die Routine so ändern, dass es machbar bleibt |
 | 6 | Alltag | Pläne passen zu Familie, Arbeit und Budget |
 | 7 | Dranbleiben | Auch nach Rückschlägen gemeinsam weitergehen |
 

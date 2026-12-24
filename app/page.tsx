@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Buchen } from "@/components/Buchen";
 import { Kerne, Zacke } from "@/components/Granatapfel";
+import { Programme } from "@/components/Programme";
 import { Text } from "@/components/Text";
 import { start, ueberMich } from "@/lib/inhalt";
 
@@ -37,6 +38,15 @@ export default function Start() {
             </ol>
           </div>
         </div>
+      </section>
+
+      <section className="breite abschnitt">
+        <h2>{start.fuerWenTitel}</h2>
+        <ul className="zeilen">
+          {start.fuerWen.map((s) => <li key={s.name}><h3>{s.name}</h3><p>{s.text}</p></li>)}
+        </ul>
+        <p className="hinweis nach">{start.fuerWenHinweis}</p>
+        <Programme />
       </section>
 
       <section className="band">

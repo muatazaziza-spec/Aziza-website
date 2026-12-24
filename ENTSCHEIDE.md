@@ -14,7 +14,7 @@ Empfehlung: ein kostenloses Erstgespräch buchen, als einziger Hauptknopf auf je
 
 **3. Wen möchtest du ansprechen?** Zum Beispiel Abnehmen, Diabetes, Darmbeschwerden, Schwangerschaft, Kinder, Sport.
 Empfehlung: ein bis drei Schwerpunkte statt «für alle».
-**Antwort:**
+**Antwort:** Sport, Schwangerschaft, Diabetes, PCOS. Vor dem Start klären: Was ist während der Ausbildung im Kanton erlaubt?
 
 **4. Wie berätst du?** Vor Ort (wo?), online oder beides?
 **Antwort:**
@@ -39,7 +39,7 @@ Empfehlung: ja, das erspart Rückfragen.
 
 **10. Unter welchem Namen trittst du auf?** Dein eigener Name oder ein Praxisname?
 Empfehlung: dein Name plus «Ernährungsberatung», falls du allein arbeitest.
-**Antwort:**
+**Antwort:** Aziza Ernährungsberatung, Inhaberin Aziza Al-Shavakh.
 
 ## C. Gestaltung und Inhalte
 

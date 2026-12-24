@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Programme } from "@/components/Programme";
 import { Text } from "@/components/Text";
 import { angebot as a } from "@/lib/inhalt";
 
@@ -18,6 +19,7 @@ export default function Angebot() {
           </li>
         ))}
       </ul>
+      <Programme />
       <div className="zwei">
         <section><h2>{a.kasseTitel}</h2><p><Text>{a.kasse}</Text></p></section>
         <section><h2>{a.absageTitel}</h2><p><Text>{a.absage}</Text></p></section>
