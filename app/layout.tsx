@@ -37,7 +37,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         <footer className="fuss">
           <div className="breite">
             <div className="fuss-ruf">
-              <h2>Fangen wir mit einem Gespräch an</h2>
+              <h2>Was möchten Sie verändern?</h2>
               <Buchen />
             </div>
             <div className="fuss-unten">

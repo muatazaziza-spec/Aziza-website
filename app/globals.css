@@ -42,6 +42,7 @@ nav a:hover, nav a[aria-current] { text-decoration: underline; text-decoration-c
 .reihe { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; }
 
 .held .breite { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(2rem, 5vw, 5rem); align-items: center; padding-block: clamp(2rem, 5vw, 4rem) clamp(3rem, 6vw, 5rem); }
+.held h1 { white-space: pre-line; }
 .held-text { display: grid; gap: 1.75rem; }
 .held-bild { display: block; width: min(100%, 25rem); height: auto; margin-inline: auto; }
 
@@ -72,8 +73,16 @@ nav a:hover, nav a[aria-current] { text-decoration: underline; text-decoration-c
 .broschuere { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-bottom: .75rem; }
 .broschuere img { display: block; width: 100%; height: auto; }
 .programm-preis { font-weight: 600; color: var(--granatrot); }
+.abschnitt > .programme:first-child { margin-top: 0; }
+.kennen { display: grid; grid-template-columns: 1fr 1fr; gap: 0 clamp(2rem, 6vw, 5rem); margin-top: 1.5rem; }
+.kennen li { font-size: 1.2rem; line-height: 1.45; padding-block: 1.25rem; border-bottom: 1px solid var(--linie); }
+.antwort { margin-top: 2rem; font-weight: 600; color: var(--granatrot); }
+.mitnehmen { display: grid; grid-template-columns: 1fr 1fr; gap: 2.25rem clamp(2rem, 6vw, 5rem); margin-top: 2.5rem; }
+.ablauf-liste { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; margin-top: 2.5rem; }
+.mitnehmen h3, .ablauf-liste h3 { margin-bottom: .4rem; }
+.offen { padding-top: 0; }
 .band { background: var(--rose); }
-.ablauf { counter-reset: n; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; margin-top: 2.5rem; }
+.ablauf { counter-reset: n; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.5rem; margin-top: 2.5rem; }
 .ablauf li { counter-increment: n; }
 .ablauf li::before { content: counter(n); display: block; font: 400 3.25rem/1 var(--titel); color: var(--granatrot); margin-bottom: .75rem; }
 .ablauf h3 { margin-bottom: .5rem; }
@@ -117,7 +126,7 @@ details p { padding-bottom: 1.25rem; }
 .fuss-unten img { width: 320px; max-width: 100%; height: auto; margin-left: -18px; }
 
 @media (max-width: 48rem) {
-  .held .breite, .zeilen li, .programme ul, .drei, .sieben, .mit-bild, .ablauf, .person, .fragen, .zwei, .kontakt { grid-template-columns: 1fr; }
+  .held .breite, .zeilen li, .kennen, .mitnehmen, .ablauf-liste, .programme ul, .drei, .sieben, .mit-bild, .ablauf, .person, .fragen, .zwei, .kontakt { grid-template-columns: 1fr; }
   nav { gap: 0 1.25rem; font-size: 1rem; }
   .kopf .breite { padding-block: .6rem; }
   .marke { margin-left: 0; }

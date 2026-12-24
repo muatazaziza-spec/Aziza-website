@@ -3,8 +3,8 @@ import { praxis } from "@/lib/inhalt";
 
 export function Buchen() {
   return praxis.buchungslink ? (
-    <a className="knopf" href={praxis.buchungslink}>Erstgespräch buchen</a>
+    <a className="knopf" href={praxis.buchungslink}>Kennenlernen vereinbaren</a>
   ) : (
-    <Link className="knopf" href="/kontakt">Erstgespräch buchen</Link>
+    <Link className="knopf" href="/kontakt">Kennenlernen vereinbaren</Link>
   );
 }

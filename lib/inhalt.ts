@@ -18,8 +18,31 @@ export const praxis = {
 };
 
 export const start = {
-  titel: "Gesund von innen",
-  text: "Es geht um mehr als Ab- oder Zunehmen: um Ihre Routine und Ihre Beziehung zum Essen. Ich begleite Sie Schritt für Schritt, vor Ort in Zürich oder online.",
+  titel: "Gesund von innen.\nOhne Verbote.",
+  text: "Sie wissen viel über gesundes Essen, und im Alltag klappt es trotzdem nicht? Gemeinsam finden wir eine Routine, die zu Ihnen passt. In Zürich oder online.",
+  knopfText: "[Kostenlos, 15 Minuten.] Danach entscheiden Sie in Ruhe.",
+  kennenTitel: "Kennen Sie das?",
+  kennen: [
+    "Jede Woche lesen Sie eine neue Regel, was Sie essen dürfen.",
+    "Unter der Woche läuft es gut, am Wochenende fangen Sie von vorne an.",
+    "Sie essen etwas Süsses und haben danach ein schlechtes Gewissen.",
+    "Für aufwendige Pläne fehlt Ihnen die Zeit.",
+  ],
+  kennenAntwort: "Sie brauchen keine weitere Diät. Sie brauchen Klarheit und kleine Schritte, die in Ihr Leben passen.",
+  mitnehmenTitel: "Das nehmen Sie mit",
+  mitnehmen: [
+    { name: "Einen Plan, der Ihnen gehört", text: "Abgestimmt auf Ihren Tag, Ihren Geschmack und Ihr Ziel." },
+    { name: "Klarheit statt Regeln", text: "Sie verstehen, warum ein Lebensmittel guttut, und können selbst entscheiden." },
+    { name: "Eine Routine für den Alltag", text: "Kleine Schritte, die auch in einer vollen Woche machbar sind." },
+    { name: "Begleitung ohne Urteil", text: "Wir schauen gemeinsam, was klappt, und passen den Rest an." },
+  ],
+  offenTitel: "Ich bin noch in Ausbildung",
+  offenText: "Das sage ich Ihnen lieber gleich. Für Sie bedeutet es:",
+  offen: [
+    { name: "Aktuelles Wissen", text: "Ich lerne, was heute gilt, und stütze mich auf Studien und die Schweizer Ernährungsempfehlungen." },
+    { name: "Klare Grenzen", text: "Ich stelle keine Diagnosen. Wenn Sie ärztliche Hilfe oder eine Ernährungstherapie brauchen, sage ich es Ihnen." },
+    { name: "Fairer Preis", text: "[Einführungspreis, solange ich in Ausbildung bin.]" },
+  ],
   // Konzept 3 und 7, siehe brand/KONZEPT-3-7.md
   dreiTitel: "Drei Zacken, eine Krone",
   dreiText: "Ernährung ist nur ein Teil des Ganzen. In der Beratung schauen wir auf drei Bereiche, die sich gegenseitig beeinflussen.",
@@ -53,14 +76,19 @@ export const start = {
   programme: [
     { bild: "frauen", name: "Für Frauen: Vier Phasen, ein Rhythmus", text: "Was Ihr Zyklus mit Ihrem Appetit zu tun hat, und welche Lebensmittel Sie in jeder Phase begleiten.", phasen: "Menstruation, Follikelphase, Eisprung, Lutealphase", preis: "Kostenlos beim ersten Gespräch" },
     { bild: "maenner", name: "Für Männer: Vier Phasen, ein Tag", text: "Was Ihr Teller mit Energie, Kraft und Schlaf zu tun hat, vom Morgen bis zum Abend.", phasen: "Morgen, Mittag, Nachmittag, Abend", preis: "Kostenlos beim ersten Gespräch" },
-  ],  ablaufTitel: "So läuft die Beratung ab",
+  ],
+  ablaufTitel: "So einfach fangen wir an",
   ablauf: [
+    { name: "Kennenlernen", text: "Sie erzählen, was Sie beschäftigt. Wir merken beide, ob es passt. [Kostenlos, 15 Minuten.]" },
     { name: "Erstgespräch", text: "Wir sprechen über Ihr Anliegen, Ihren Alltag und Ihre Essgewohnheiten. Dauer: [Minuten]." },
     { name: "Ihr Plan", text: "Sie erhalten konkrete Schritte, die zu Ihrem Tagesablauf und Ihrem Geschmack passen." },
     { name: "Folgetermine", text: "Wir schauen, was funktioniert hat, und passen den Plan an. Üblicher Abstand: [Wochen]." },
   ],
   fragenTitel: "Häufige Fragen",
   fragen: [
+    { frage: "Sie sind noch in Ausbildung. Bin ich bei Ihnen richtig?", antwort: "Ja, wenn Sie gesund sind und Ihre Routine oder Ihre Beziehung zum Essen verändern möchten. Im Kennenlerngespräch finden wir heraus, ob ich Ihnen helfen kann. Wenn nicht, sage ich es Ihnen offen." },
+    { frage: "Muss ich auf etwas verzichten?", antwort: "Nein. Ich arbeite ohne Verbotslisten. Wir schauen, was Sie öfter essen möchten und was gut in Ihren Alltag passt." },
+    { frage: "Muss ich nach dem Kennenlernen weitermachen?", antwort: "Nein. Sie entscheiden danach in Ruhe, ob Sie einen Termin buchen." },
     { frage: "Übernimmt die Krankenkasse die Kosten?", antwort: "Nein, zurzeit nicht. Ich bin noch in Ausbildung und rechne nicht über die Krankenkasse ab. Sie bezahlen die Beratung selbst." },
     { frage: "Was bringe ich zum Erstgespräch mit?", antwort: "[Zum Beispiel ein Ernährungstagebuch über drei Tage.]" },
     { frage: "Beraten Sie auch bei Krankheiten?", antwort: "Ich stelle keine Diagnosen und behandle keine Krankheiten. Bei Diabetes oder PCOS begleite ich Sie ergänzend, in Absprache mit Ihrer Ärztin oder Ihrem Arzt. Bei Essstörungen oder ärztlich verordneter Ernährungstherapie wenden Sie sich bitte an eine zugelassene Fachperson." },
@@ -73,10 +101,10 @@ export const angebot = {
   titel: "Angebot und Preise",
   text: "Sie buchen einzelne Termine oder ein Paket. [Hinweis zur Zahlungsart.]",
   leistungen: [
+    { name: "Kennenlernen", dauer: "[15 Minuten]", preis: "[Kostenlos]", text: "Wir sprechen kurz über Ihr Anliegen und schauen, ob es passt." },
     { name: "Erstgespräch", dauer: "[Minuten]", preis: "CHF [Betrag]", text: "Anliegen, Gewohnheiten und Ziele besprechen, erste Schritte festlegen." },
     { name: "Folgetermin", dauer: "[Minuten]", preis: "CHF [Betrag]", text: "Rückblick, offene Fragen und Anpassung Ihres Plans." },
     { name: "Paket", dauer: "[Anzahl Termine]", preis: "CHF [Betrag]", text: "Erstgespräch und mehrere Folgetermine. [Inhalt des Pakets.]" },
-    { name: "[Weiteres Angebot]", dauer: "[Dauer]", preis: "CHF [Betrag]", text: "[Zum Beispiel Kurs, Vortrag oder Einkaufsbegleitung.]" },
   ],
   kasseTitel: "Krankenkasse",
   kasse: "Ich bin noch in Ausbildung und rechne zurzeit nicht über die Krankenkasse ab. Sie bezahlen die Beratung selbst.",
@@ -100,7 +128,7 @@ export const ueberMich = {
 };
 
 export const kontakt = {
-  titel: "Termin vereinbaren",
-  text: "Schreiben Sie mir oder rufen Sie an. Ich melde mich innerhalb von [Anzahl] Arbeitstagen.",
+  titel: "Lernen wir uns kennen",
+  text: "Ein Satz genügt: Was möchten Sie verändern? Schreiben Sie mir oder rufen Sie an. Ich melde mich innerhalb von [Anzahl] Arbeitstagen.",
   hinweis: "Bitte senden Sie keine Gesundheitsdaten per E-Mail. Diese besprechen wir im Termin.",
 };
