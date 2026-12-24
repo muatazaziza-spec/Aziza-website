@@ -64,7 +64,12 @@ details p { padding-bottom: 1.25rem; }
 .seite { padding-block: clamp(3rem, 7vw, 5.5rem) clamp(4rem, 9vw, 7rem); }
 .seite > h1 + p { margin-top: 1.5rem; }
 .seite h1 { font-size: clamp(2rem, 4.2vw, 3.1rem); }
-.schmal p + p { margin-top: 1.25rem; }
+.recht p + p, .recht p + ul { margin-top: 1rem; }
+.recht section { margin-top: 2.75rem; }
+.recht h2 { font-size: 1.5rem; margin-bottom: .75rem; }
+.recht li { max-width: 62ch; padding-left: 1.25rem; position: relative; }
+.recht li + li { margin-top: .4rem; }
+.recht li::before { content: ""; position: absolute; left: 0; top: .65em; width: .4em; height: .4em; background: var(--hellrot); border-radius: 50%; }
 .preise { margin-top: 3rem; border-top: 2px solid var(--granatrot); }
 .preise li { display: grid; grid-template-columns: 1fr 10rem 8rem; gap: .5rem 2rem; align-items: baseline; padding-block: 1.75rem; border-bottom: 1px solid var(--linie); }
 .preise h2 { font: 600 1.25rem/1.35 var(--text); }

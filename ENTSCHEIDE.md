@@ -6,7 +6,7 @@ So geht's: Schreib deine Antwort hinter **Antwort:**. Stichworte genügen. Wo du
 
 **1. In welchem Land arbeitest du?** Schweiz, Deutschland oder Österreich?
 Bestimmt Rechtstexte, Berufsbezeichnung und Krankenkassen-Infos.
-**Antwort:**
+**Antwort:** Schweiz. Noch offen: Kanton und Ort.
 
 **2. Was soll ein Besucher auf der Website vor allem tun?** Termin buchen, anrufen, Formular senden oder etwas kaufen?
 Empfehlung: ein kostenloses Erstgespräch buchen, als einziger Hauptknopf auf jeder Seite.
@@ -97,11 +97,11 @@ Empfehlung: einfache Statistik ohne Cookies, Newsletter erst später.
 
 **24. Welche Angaben gehören ins Impressum?** Voller Name, Adresse, E-Mail, Rechtsform, allenfalls Register- oder Steuernummer.
 Kläre auch, ob du deine Privatadresse veröffentlichen willst oder eine Praxisadresse hast.
-**Antwort:**
+**Antwort:** Entwurf steht in `lib/recht.ts`, deine Angaben fehlen noch.
 
 **25. Wer erstellt oder prüft die Datenschutzerklärung?**
 Wichtig, weil Anfragen Gesundheitsdaten enthalten können und Dienste wie Vercel Daten im Ausland verarbeiten können.
-**Antwort:**
+**Antwort:** Entwurf steht in `lib/recht.ts`. Noch offen: Anbieter für E-Mail, Praxissoftware und Online-Beratung, Aufbewahrungsfrist im Kanton, fachliche Prüfung.
 
 **26. Welche Aussagen zur Wirkung möchtest du machen?**
 Empfehlung: keine Heil- oder Erfolgsversprechen wie «10 kg in 4 Wochen». Gesundheitswerbung ist rechtlich eingeschränkt.

@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
-import { Text } from "@/components/Text";
+import { Abschnitte } from "@/components/Abschnitte";
+import { datenschutz, datenschutzEinleitung } from "@/lib/recht";
 
-export const metadata: Metadata = { title: "Datenschutz" };
+export const metadata: Metadata = { title: "Datenschutzerklärung" };
 
 export default function Datenschutz() {
   return (
-    <div className="breite seite schmal">
+    <div className="breite seite recht">
       <h1>Datenschutz</h1>
-      <p><Text>[Hier kommt die geprüfte Datenschutzerklärung hin. Sie hängt vom Land und von den eingesetzten Diensten ab: Hosting bei Vercel, Buchungstool, Statistik, E-Mail.]</Text></p>
+      <p className="gross">{datenschutzEinleitung}</p>
+      <Abschnitte liste={datenschutz} />
     </div>
   );
 }
