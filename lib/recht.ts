@@ -11,16 +11,14 @@ export const impressum: Abschnitt[] = [
   {
     titel: "Berufliche Angaben",
     liste: [
-      `Berufsbezeichnung: ${p.titel}`,
-      "Ausbildungsabschluss: [Diplom, Schule, Land]",
-      "Berufsausübungsbewilligung: [Kanton, falls vorhanden]",
-      "Berufsverband: [Verband, falls Mitglied]",
+      p.titel,
       "Unternehmens-Identifikationsnummer: [CHE-Nummer, falls vorhanden]",
     ],
   },
   {
     titel: "Hinweis zu den Inhalten",
     absaetze: [
+      "Ich bin in Ausbildung, stelle keine Diagnosen und behandle keine Krankheiten.",
       "Die Informationen auf dieser Website sind allgemeiner Art. Sie ersetzen keine persönliche Beratung und keine ärztliche Untersuchung oder Behandlung.",
       "Für Inhalte verlinkter Websites sind deren Betreiber verantwortlich.",
     ],
@@ -61,7 +59,7 @@ export const datenschutz: Abschnitt[] = [
     titel: "Beratung und Gesundheitsdaten",
     absaetze: [
       "Für die Beratung bearbeite ich Angaben zu Ihrer Person, Gesundheit und Ernährung sowie Abrechnungsdaten. Gesundheitsdaten sind besonders schützenswert. Ich verwende sie nur für Ihre Beratung, die Dokumentation und die Abrechnung.",
-      "Ich unterstehe dem Berufsgeheimnis nach Art. 321 des Strafgesetzbuchs. Angaben an Ihre Ärztin, Ihren Arzt oder andere Fachpersonen gebe ich nur mit Ihrer Einwilligung weiter oder wenn das Gesetz es verlangt oder erlaubt.",
+      "Ich behandle Ihre Angaben vertraulich. Informationen an Ihre Ärztin, Ihren Arzt oder andere Fachpersonen gebe ich nur mit Ihrer Einwilligung weiter oder wenn das Gesetz es verlangt oder erlaubt.",
     ],
   },
   {
@@ -72,7 +70,6 @@ export const datenschutz: Abschnitt[] = [
       "E-Mail: [Anbieter und Land]",
       "Praxissoftware und Ablage: [Anbieter und Land]",
       "Online-Beratung: [Programm, Anbieter und Land]",
-      "Krankenversicherung und Abrechnungsstelle, soweit für die Abrechnung nötig",
       "[Weitere Empfänger, zum Beispiel Treuhand]",
     ],
   },

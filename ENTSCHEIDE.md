@@ -32,10 +32,10 @@ Empfehlung: ja, das erspart Rückfragen.
 **Antwort:**
 
 **8. Übernehmen Krankenkassen einen Teil?** Welche Anerkennungen oder Kassenzulassungen hast du?
-**Antwort:**
+**Antwort:** Während der Ausbildung keine Abrechnung über die Krankenkasse.
 
 **9. Welche Ausbildung und Titel hast du, genau wie auf dem Diplom?**
-**Antwort:**
+**Antwort:** Zurzeit in Ausbildung. Noch offen: Ausbildung, Schule und Abschlussjahr.
 
 **10. Unter welchem Namen trittst du auf?** Dein eigener Name oder ein Praxisname?
 Empfehlung: dein Name plus «Ernährungsberatung», falls du allein arbeitest.

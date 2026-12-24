@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Buchen } from "@/components/Buchen";
+import { Kerne, Zacke } from "@/components/Granatapfel";
 import { Text } from "@/components/Text";
 import { start, ueberMich } from "@/lib/inhalt";
 
@@ -18,12 +19,24 @@ export default function Start() {
       </section>
 
       <section className="breite abschnitt">
-        <h2>{start.schwerpunkteTitel}</h2>
-        <ul className="schwerpunkte">
-          {start.schwerpunkte.map((s, i) => (
-            <li key={i}><h3><Text>{s.name}</Text></h3><p><Text>{s.text}</Text></p></li>
-          ))}
+        <h2>{start.dreiTitel}</h2>
+        <p className="gross einleitung">{start.dreiText}</p>
+        <ul className="drei">
+          {start.drei.map((s) => <li key={s.name}><Zacke /><h3>{s.name}</h3><p>{s.text}</p></li>)}
         </ul>
+      </section>
+
+      <section className="zart">
+        <div className="breite abschnitt sieben">
+          <Kerne />
+          <div>
+            <h2>{start.siebenTitel}</h2>
+            <p className="gross einleitung">{start.siebenText}</p>
+            <ol>
+              {start.sieben.map((s) => <li key={s.name}><h3>{s.name}</h3><p>{s.text}</p></li>)}
+            </ol>
+          </div>
+        </div>
       </section>
 
       <section className="band">

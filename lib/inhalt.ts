@@ -6,7 +6,7 @@ export const praxis = {
   name: "Aziza",
   zusatz: "Ernährungsberatung",
   person: "[Vor- und Nachname]",
-  titel: "[Berufstitel laut Diplom]",
+  titel: "In Ausbildung: [Ausbildung und Schule]",
   strasse: "[Strasse und Nummer]",
   ort: "[PLZ und Ort]",
   land: "Schweiz",
@@ -19,12 +19,25 @@ export const praxis = {
 
 export const start = {
   titel: "Essen, das zu Ihrem Alltag passt",
-  text: "Persönliche Ernährungsberatung bei [Schwerpunkt 1], [Schwerpunkt 2] und [Schwerpunkt 3]. Vor Ort in [Ort] oder online.",
-  schwerpunkteTitel: "Womit Sie zu mir kommen können",
-  schwerpunkte: [
-    { name: "[Schwerpunkt 1]", text: "[Zwei Sätze: Welche Situation kennt die Person, und wobei helfen Sie?]" },
-    { name: "[Schwerpunkt 2]", text: "[Zwei Sätze: Welche Situation kennt die Person, und wobei helfen Sie?]" },
-    { name: "[Schwerpunkt 3]", text: "[Zwei Sätze: Welche Situation kennt die Person, und wobei helfen Sie?]" },
+  text: "Ernährung, Bewegung und Psyche gehören zusammen. Ich begleite Sie Schritt für Schritt, vor Ort in [Ort] oder online.",
+  // Konzept 3 und 7, siehe brand/KONZEPT-3-7.md
+  dreiTitel: "Drei Zacken, eine Krone",
+  dreiText: "Ernährung ist nur ein Teil des Ganzen. In der Beratung schauen wir auf drei Bereiche, die sich gegenseitig beeinflussen.",
+  drei: [
+    { name: "Ernährung", text: "Was und wie Sie essen: ausgewogen, mit Genuss und ohne komplizierte Regeln." },
+    { name: "Bewegung", text: "Wie aktiv Ihr Alltag ist, und welche Bewegung Ihnen Freude macht." },
+    { name: "Psyche", text: "Wie Stress, Gefühle und Gewohnheiten mitessen, und was Ihnen guttut." },
+  ],
+  siebenTitel: "Sieben Kerne meiner Arbeit",
+  siebenText: "Das Wertvolle am Granatapfel steckt im Inneren. Diese sieben Grundsätze stecken in jeder Beratung.",
+  sieben: [
+    { name: "Zuhören", text: "Ihre Geschichte kommt vor jeder Empfehlung." },
+    { name: "Hinschauen", text: "Wir finden heraus, was hinter einer Gewohnheit steckt." },
+    { name: "Klarheit", text: "Ich erkläre einfach, damit Sie das Warum kennen." },
+    { name: "Genuss", text: "Essen darf Freude machen, auch wenn sich etwas ändert." },
+    { name: "Kleine Schritte", text: "Lieber eine machbare Veränderung als zehn Vorsätze." },
+    { name: "Alltag", text: "Ihr Plan passt zu Familie, Arbeit und Budget." },
+    { name: "Dranbleiben", text: "Rückschläge gehören dazu. Wir gehen gemeinsam weiter." },
   ],
   ablaufTitel: "So läuft die Beratung ab",
   ablauf: [
@@ -34,8 +47,9 @@ export const start = {
   ],
   fragenTitel: "Häufige Fragen",
   fragen: [
-    { frage: "Übernimmt die Krankenkasse die Kosten?", antwort: "Die Grundversicherung beteiligt sich bei bestimmten Diagnosen, wenn eine ärztliche Verordnung vorliegt und die Fachperson zugelassen ist. Franchise und Selbstbehalt gelten auch hier. [Ihre Zulassung zur Grundversicherung: ja oder nein.] Klären Sie die Übernahme bitte vor dem ersten Termin mit Ihrer Krankenkasse." },
-    { frage: "Was bringe ich zum Erstgespräch mit?", antwort: "[Zum Beispiel Ernährungstagebuch, aktuelle Laborwerte, Medikamentenliste.]" },
+    { frage: "Übernimmt die Krankenkasse die Kosten?", antwort: "Nein, zurzeit nicht. Ich bin noch in Ausbildung und rechne nicht über die Krankenkasse ab. Sie bezahlen die Beratung selbst." },
+    { frage: "Was bringe ich zum Erstgespräch mit?", antwort: "[Zum Beispiel ein Ernährungstagebuch über drei Tage.]" },
+    { frage: "Beraten Sie auch bei Krankheiten?", antwort: "Nein. Ich stelle keine Diagnosen und behandle keine Krankheiten. Bei Beschwerden, Essstörungen oder ärztlich verordneter Ernährungstherapie wenden Sie sich bitte an Ihre Ärztin, Ihren Arzt oder eine zugelassene Fachperson." },
     { frage: "Geht die Beratung auch online?", antwort: "[Ja oder nein, und mit welchem Programm.]" },
     { frage: "Wie sage ich einen Termin ab?", antwort: "Per E-Mail oder Telefon, mindestens [24] Stunden vorher." },
   ],
@@ -51,7 +65,7 @@ export const angebot = {
     { name: "[Weiteres Angebot]", dauer: "[Dauer]", preis: "CHF [Betrag]", text: "[Zum Beispiel Kurs, Vortrag oder Einkaufsbegleitung.]" },
   ],
   kasseTitel: "Krankenkasse",
-  kasse: "Mit ärztlicher Verordnung beteiligt sich die Grundversicherung bei bestimmten Diagnosen, abzüglich Franchise und Selbstbehalt. [Ihre Zulassung zur Grundversicherung: ja oder nein.] [Anerkennung durch Zusatzversicherungen.] Bitte fragen Sie vor dem ersten Termin bei Ihrer Krankenkasse nach.",
+  kasse: "Ich bin noch in Ausbildung und rechne zurzeit nicht über die Krankenkasse ab. Sie bezahlen die Beratung selbst.",
   absageTitel: "Absagen",
   absage: "Bitte sagen Sie Termine mindestens [24] Stunden vorher ab. Später abgesagte oder versäumte Termine verrechne ich mit [Betrag oder Anteil].",
 };
@@ -59,15 +73,15 @@ export const angebot = {
 export const ueberMich = {
   titel: "Über mich",
   absaetze: [
-    "Ich bin [Vor- und Nachname], [Berufstitel laut Diplom] in [Ort].",
+    "Ich bin [Vor- und Nachname] aus [Ort] und mache zurzeit eine Ausbildung: [Ausbildung und Schule].",
     "[Warum haben Sie diesen Beruf gewählt? Zwei bis drei Sätze in Ihren eigenen Worten.]",
     "[Wie arbeiten Sie, und was ist Ihnen in der Beratung wichtig?]",
   ],
-  werdegangTitel: "Ausbildung und Anerkennung",
+  werdegangTitel: "Mein Weg",
   werdegang: [
-    { jahr: "[Jahr]", text: "[Abschluss, Schule]" },
-    { jahr: "[Jahr]", text: "[Weiterbildung]" },
-    { jahr: "[Jahr]", text: "[Verband oder Kassenanerkennung]" },
+    { jahr: "Heute", text: "In Ausbildung: [Ausbildung und Schule], Abschluss voraussichtlich [Jahr]" },
+    { jahr: "[Jahr]", text: "[Kurs oder frühere Ausbildung]" },
+    { jahr: "[Jahr]", text: "[Berufserfahrung]" },
   ],
 };
 
